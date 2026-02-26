@@ -1,0 +1,13 @@
+# HTTP and API
+requests>=2.31.0
+alpaca-trade-api>=3.0.0
+
+# Environment and config
+python-dotenv>=1.0.0
+
+# Data and utilities
+pandas>=2.0.0
+
+# Optional: more brokers (uncomment as needed)
+# ib_insync>=0.9.86
+# schwab-py>=0.3.0
